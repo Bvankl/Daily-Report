@@ -1,20 +1,20 @@
 WINLINK CUSTOM REPORT
 ---------------------
-Updated : Dec 17 12:22 PM EST
+Updated : Dec 17 06:13 PM EST
 Sunrise: 7:45 AM   Sunset: 5:00 PM
 
 WAYNE CO. WEATHER
 ------------------
-CURRENT : 37F, Partly Sunny
+CURRENT : 36F, Mostly Cloudy
 ALERTS  : None
 HAZARDS : Snow expected.
-FORECAST: Partly Sunny. High 39F. Tonight: Low 29F. Wind S 7 to 12 mph.
+FORECAST: Mostly Cloudy. High 36F. Tonight: Low 30F. Wind W 8 to 12 mph.
 
 HF CONDITIONS
 -------------
-SFI     : 89
-K-INDEX : 1
-80/40   : Day Fair | Night Good
-30/20   : Day Fair | Night Fair
-17/15   : Day Poor | Night Poor
-12/10   : Day Poor | Night Poor
+SFI     : N/A
+K-INDEX : N/A
+80/40   : Day N/A | Night N/A
+30/20   : Day N/A | Night N/A
+17/15   : Day N/A | Night N/A
+12/10   : Day N/A | Night N/A
